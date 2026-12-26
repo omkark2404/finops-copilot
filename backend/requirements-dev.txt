@@ -10,6 +10,7 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.15.1
     # via
+    #   fastapi
     #   google-genai
     #   httpx
     #   starlette
@@ -22,7 +23,7 @@ boolean-py==5.0
     # via license-expression
 cachecontrol==0.14.4
     # via pip-audit
-certifi==2026.7.22
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -45,7 +46,7 @@ distro==1.9.0
     # via google-genai
 duckdb==1.5.6
     # via -r backend/requirements.in
-fastapi==0.143.3
+fastapi==0.168.5
     # via -r backend/requirements.in
 filelock==4.2.0
     # via cachecontrol
@@ -109,7 +110,7 @@ numpy==2.5.4
     #   scikit-learn
     #   scipy
     #   statsmodels
-opentelemetry-api==1.45.1
+opentelemetry-api==1.46.2
     # via fastapi
 packageurl-python==0.17.6
     # via cyclonedx-python-lib
@@ -143,7 +144,7 @@ py-serializable==2.1.0
     # via cyclonedx-python-lib
 pyarrow==23.0.1
     # via -r backend/requirements.in
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
@@ -184,7 +185,7 @@ python-dotenv==1.2.4
     #   pydantic-settings
     #   pytest-env
     #   uvicorn
-python-multipart==0.0.32
+python-multipart==0.0.37
     # via -r backend/requirements.in
 pytz==2026.5
     # via pandas
@@ -219,7 +220,7 @@ sqlalchemy==2.1.5
     # via
     #   -r backend/requirements.in
     #   alembic
-starlette==1.8.0
+starlette==1.11.2
     # via fastapi
 statsmodels==0.15.0
     # via -r backend/requirements.in
