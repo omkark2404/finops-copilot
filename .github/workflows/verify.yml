@@ -33,7 +33,10 @@ jobs:
       - run: backend/.venv/bin/ruff format --check backend/app backend/tests backend/migrations backend/run_evaluation.py backend/verify_integration.py backend/verify_live_gemini.py backend/evaluate_public_sample.py scripts
       - run: .venv/bin/pytest tests/ -q
         working-directory: backend
-      - run: backend/.venv/bin/pip-audit -r backend/requirements.txt
+# lightgbm 4.7.0 is the latest release and CVE-2026-92786 has no fixed
+      # version yet, so pip-audit would always fail on it. Ignore only this
+      # advisory; remove the flag once a fixed lightgbm release exists.
+      - run: backend/.venv/bin/pip-audit -r backend/requirements.txt --ignore-vuln CVE-2026-92786
       - run: npm ci
         working-directory: frontend
       - run: npm audit
