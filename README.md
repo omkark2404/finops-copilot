@@ -4,6 +4,8 @@ A portfolio prototype for investigating FOCUS-formatted cloud billing exports. P
 
 **Maintainer:** [Omkar](https://github.com/omkark2404) · [Repository](https://github.com/omkark2404/finops-copilot)
 
+[![Verify](https://github.com/omkark2404/finops-copilot/actions/workflows/verify.yml/badge.svg)](https://github.com/omkark2404/finops-copilot/actions/workflows/verify.yml) · **Live demo:** [finops-copilot-eta.vercel.app](https://finops-copilot-eta.vercel.app)
+
 ![Synthetic test dashboard](docs/images/dashboard.png)
 
 The screenshot uses a **SYNTHETIC TEST FIXTURE**, not customer data. It demonstrates the UI, not forecast accuracy or realized savings.
